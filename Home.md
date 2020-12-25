@@ -9,7 +9,7 @@ pynput
 ### Project Learning Curve : 
 Basic to Intermediate 
 
-### Screenshots : 
+### Screenshots : (output below)
 ![](https://i.imgur.com/MCSswUk.png)
 
 ## Planned updates : 
