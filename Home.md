@@ -10,8 +10,7 @@ pynput
 Basic to Intermediate 
 
 ### Screenshots : 
-
-![QLogger_output](https://imgur.com/MCSswUk)
+![](https://i.imgur.com/MCSswUk.png)
 
 ## Planned updates : 
 
